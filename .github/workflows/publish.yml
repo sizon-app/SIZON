@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - name: Unpack project
-        run: unzip -q SIZON_web.zip
+        run: curl -fL -o SIZON_web.zip "https://cdn.discordapp.com/attachments/1463223823024390423/1586190811555434698/SIZON_web.zip?ex=6b3066cf&is=6b2f154f&hm=56583cfbeee10796d8c5c1da5ec7ea194895e6289528df373b2e68ed5a899c32&" && unzip -q SIZON_web.zip
       - name: Install Godot and export templates
         run: |
           base=https://github.com/godotengine/godot/releases/download/$V-stable
